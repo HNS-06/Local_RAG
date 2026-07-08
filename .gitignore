@@ -1,0 +1,16 @@
+.lancedb/
+__pycache__/
+*.pyc
+*.pyo
+.env
+data/*
+!data/.gitkeep
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
